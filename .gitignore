@@ -3,6 +3,47 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# =========================
+# Odoo
+# =========================
+*.log
+*.pid
+*.py~
+*.swp
+*.swo
+
+# Odoo filestore (local)
+.filestore/
+filestore/
+
+# Odoo sessions / cache
+.sessions/
+.cache/
+
+# =========================
+# Databases / dumps
+# =========================
+*.dump
+*.sql
+
+# =========================
+# IDEs / Editors
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
 # C extensions
 *.so
 
